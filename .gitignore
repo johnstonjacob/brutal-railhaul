@@ -1,0 +1,6 @@
+bin/
+obj/
+*.sav
+*.sav.tmp
+.vs/
+*.user
